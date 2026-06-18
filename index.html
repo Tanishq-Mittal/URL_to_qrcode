@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class = "wrapper">
+      <h1> QR Code Generator </h1> 
+      <br><br>
+      <input type = "text" id = "inputText"  placeholder = "Enter the url">
+      <button onclick = "generateQRCode()"> Generate QR Code </button>
+      <button id="downloadBtn" onclick="downloadQR()">Download JPG</button>
+      <div class="qr-box">
+        <canvas id="qrcode"></canvas>
+    </div>
+
+</div>
+        <script src = "https://cdn.jsdelivr.net/npm/qrcode@1.4.4/build/qrcode.min.js"></script>
+        <script src="script.js"></script>
+
+        <footer>
+    <p>Made by Tanishq Mittal | <a href="https://my-portfolio0607.vercel.app/"> View my Portfolio</a></p>
+  </footer>
+
+</body>
+</html>
